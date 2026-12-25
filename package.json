@@ -1,0 +1,14 @@
+{
+  "name": "bank-resikan",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Aplikasi bank sampah dengan kartu QR, saldo rupiah, dan PWA",
+  "scripts": {
+    "start": "node --no-warnings --env-file-if-exists=pengaturan.env server.js",
+    "test": "node --no-warnings --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

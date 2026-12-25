@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>bank-resikan</title>
+<meta name="description" content="Aplikasi bank sampah: kartu QR nasabah, setoran limbah, saldo rupiah, dan pencairan di kasir.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+<link rel="manifest" href="petugas.webmanifest">
+<link rel="icon" href="ikon-192.png"><link rel="apple-touch-icon" href="ikon-apple.png">
+<meta name="theme-color" content="#08727f"><meta name="apple-mobile-web-app-title" content="bank-resikan">
+</head>
+<body>
+<div id="app">
+  <nav id="nav" aria-label="Menu utama"></nav>
+  <main id="main" tabindex="-1"><p class="wait">Membuka buku tabungan…</p></main>
+  <footer class="kaki"><p>bank-resikan, dibuat oleh <a href="https://smktiannajiyah.sch.id" target="_blank" rel="noopener">smktiannajiyah.sch.id</a></p></footer>
+</div>
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+<div id="toast" popover="manual" role="status" aria-live="polite"></div>
+<script defer src="qrcode.js"></script>
+<script defer src="jsQR.js"></script>
+<script defer src="logo.js"></script>
+<script defer src="pwa.js"></script>
+<script defer src="data.js"></script>
+<script defer src="kartu.js"></script>
+<script defer src="app.js"></script>
+</body>
+</html>
